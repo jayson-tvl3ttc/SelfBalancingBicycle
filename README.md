@@ -137,11 +137,4 @@ Under disturbance tests, the bicycle restored its balance within 0.3 seconds aft
 ![IMG_3763](https://github.com/user-attachments/assets/e479775a-121c-4882-9d40-3d5559eea375)
 *Rear wheel drive module.*
 
----
-##  Author
 
-**Jayson Chen**  
-Master’s in Audio and Music Technology  
-University of York  
-
-Contact: *[jaysonchen816@gmail.com]*  
